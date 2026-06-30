@@ -5,3 +5,6 @@ streamlit
 matplotlib
 joblib
 requests
+RPi.GPIO
+spidev
+smbus2
